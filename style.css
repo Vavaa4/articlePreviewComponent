@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+
+:root{
+    --very-dark-blue: hsl(217, 19%, 35%);
+    --desaturated-dark-blue: hsl(214, 17%, 51%);
+    --grayish-blue: hsl(212, 23%, 69%);
+    --light-grayish-blue: hsl(210, 46%, 95%);
+
+    --font-size: 13px;
+}
+body{
+    width: 100vw;
+    height: 100vh;
+    /* overflow: hidden; */
+    margin: 0;
+    padding: 0;
+    background-color: var(--light-grayish-blue);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: "Manrope", sans-serif;
+}
+
+#card{
+    width: 70%;
+    min-height: 35%;
+    display: flex;
+    border-radius: 10px;
+    /* overflow: hidden; */
+    box-shadow: 4px 4px 30px var(--very-dark-blue);
+    margin-bottom: 3rem;
+}
+#card-header{
+    flex: 1;
+}
+#card-header img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px 0 0 10px;
+}
+#card-body{
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    padding: 1.5rem;
+    background-color: white;
+    border-radius: 0 10px 10px 0;
+    /* width: 90%;
+    height: 100%; */
+}
+#card-body h1{
+    font-size: 1.2rem;
+    margin-bottom: 0;
+}
+#card-body p{
+    font-size: 0.9rem;
+    margin: 0;
+}
+#avatar{
+    display: flex;
+    padding-top: 1.5rem;
+    align-items: center;
+    justify-content: space-between;
+}
+#avatar img{
+    width: 10%;
+    height: auto;
+    margin-right: 1rem;
+    border-radius: 50%;
+}
+#avatar div{
+    flex-grow: 1;
+}
+#avatar p{
+    margin: 0;
+    font-size: 0.8rem;
+}
+#button{
+    position: relative;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+#button:hover{
+    background-color: var(--very-dark-blue);
+}
+#button img{
+    width: 20px;
+    height: 20px;
+}
+article{
+    background-color: var(--very-dark-blue);
+    display: none;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.8rem;
+    border-radius: 8px;
+    position: absolute;
+    top: -70px;
+    width: 13rem;
+}
+article.active{
+    display: flex;
+}
+article p{
+    color: var(--grayish-blue);
+    font-family: "Manrope", sans-serif;
+    text-transform: uppercase;
+    padding: 0 1rem;
+    letter-spacing: 0.3rem;
+}
