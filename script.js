@@ -1,6 +1,6 @@
-let articleElement = document.getElementById('article');
-let btnElement = document.getElementById('button');
+let shrBtn = document.getElementById('sharebtn');
+let popupDiv = document.getElementById('popup');
 
-btnElement.addEventListener('click', function(){
-    articleElement.classList.toggle('active');
+shrBtn.addEventListener('click', function(){
+    popupDiv.classList.toggle('active');
 })
